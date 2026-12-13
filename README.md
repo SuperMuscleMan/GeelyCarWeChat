@@ -8,6 +8,12 @@
 | 右侧左下角 200082 | 保留原功能 | 微信取消 (1,3) |
 | 语音键 200231 | DuerOS | HiCar |
 
+## 最新版本
+
+[V3 RC3 发布说明、指纹与构建方法](releases/v3-rc3.md) · [RC2 → RC3 精确补丁](src/rc3/patch_rc2_to_rc3.py)
+
+GitHub 暂无 APK 下载附件；原签名安装包留存在个人归档。
+
 ## 文档与源码
 
 - [详细折腾记录](docs/research.md) · [个人博客](https://supermuscleman.github.io/#/note/geely-l6-wechat)
