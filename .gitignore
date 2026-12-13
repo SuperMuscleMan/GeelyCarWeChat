@@ -1,0 +1,12 @@
+*.apk
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.jar
+__pycache__/
+*.pyc
+build/
+private/
+out/
