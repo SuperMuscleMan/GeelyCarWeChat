@@ -1,0 +1,62 @@
+PASS confirm actual DEX event (1,2)
+PASS single VOICE_RECOGNITION capture candidate
+PASS block unknown source
+PASS block client source differs
+PASS block effective source differs
+PASS block two recognition clients
+PASS block recognition and communication
+PASS block null configuration
+PASS block null list
+PASS block record query exception
+PASS block microphone muted
+PASS block phone mode with recognition
+PASS block focus held with recognition
+PASS real sample 200082 4757ms
+PASS real sample 119 2365ms
+PASS real sample 200082 1781ms
+PASS real sample 200082 2134ms
+PASS real sample 119 2452ms
+PASS real sample 200082 1964ms
+PASS real sample 119 1928ms
+PASS real sample 200082 5521ms
+PASS real sample 200082 6427ms
+PASS real sample 200082 6793ms
+PASS real sample 119 5820ms
+PASS real sample 119 6519ms
+PASS real sample 119 7074ms
+PASS reject hold 1
+PASS reject hold 1499
+PASS reject hold 8001
+PASS reject hold 10000
+PASS accept boundary 1500
+PASS accept boundary 8000
+PASS block moving speed
+PASS block reverse speed
+PASS block NaN
+PASS block not P
+PASS block unknown gear
+PASS block stale speed
+PASS block future speed
+PASS block unsupported car
+PASS block bad property status
+PASS block not logged in
+PASS block overlay denied
+PASS block recording busy
+PASS block focus still held
+PASS block phone mode
+PASS block no native listener
+PASS block native exception
+PASS cancel idle blocked
+PASS cancel active recording in normal audio mode
+PASS repeat native dispatch without one-shot flag
+PASS view changed during hold
+PASS view changed before dispatch
+PASS expired request
+PASS CANCEL while guard pending
+PASS disconnect while pending
+PASS duplicate DOWN and UP
+PASS missing UP
+PASS after cancel wait view change + recording idle + native focus flag
+PASS confirm cancel confirm with recognition capture
+PASS precise client/effective recording logs
+61 actual-Dex mock-path tests passed; no ART / device execution

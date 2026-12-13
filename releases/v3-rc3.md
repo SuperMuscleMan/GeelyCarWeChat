@@ -19,7 +19,15 @@
 | SHA-256 | `49b1e5c840653c99edc272e8c3e7e1b7c9ab7202699b7868090f11a42511c8da` |
 | 签名证书 SHA-256 | `398ca39acc8ea05dd9e6a68cceffcb44f407b73059d299b26207f5614283a90c` |
 
-**GitHub APK 附件目前未上传，尚未建立正式 GitHub Release。** 原始第三方微信及派生 APK 的分发授权与 Hook 安全审计尚未核实。已经构建、签名的原 RC3 安装包保存在车主的个人归档中。此页面不是 APK 下载地址。
+**本候选版仅发布自研源码、补丁、Review 和校验清单，不提供公开 APK 下载。** 未确认第三方微信、原车系统 APK 及派生 APK 的公开分发权。安装包指纹用于核对已有合法副本，不代表官方签名或认证。
+
+[GitHub 预发布与附件](https://github.com/SuperMuscleMan/GeelyCarWeChat/releases/tag/v3.0.0-rc3)
+
+## 原始构建器
+
+[历史打包脚本与说明](../src/rc3/README.md) · [构建文档](../docs/build.md) · [原版 APK 复核](../tests/rc3-artifact-verification.txt)
+
+构建需精确匹配的 RC2 输入，本仓库不提供该输入。不改原签名 APK；自行签名的产物通常不能覆盖以旧证书签名的版本。
 
 ## 增量构建
 
@@ -36,7 +44,7 @@ python3 src/rc3/patch_rc2_to_rc3.py wechat_car_L6_V3_RC2.apk RC3-unsigned.apk
 - 历史完整生成器重新构建，70 项实际 DEX 模拟路径测试通过。
 - 精确增量补丁独立重建，再次通过 70 项模拟测试。
 - RC2 → RC3 非签名条目仅 classes3.dex 变化；实际字节变化为版本日志、阈值及 DEX 校验头。
-- 原 RC3 ZIP CRC、V1 jarsigner 验证、V2 签名与内容摘要密码学校验通过；与 RC2 签名证书一致。自签证书不代表官方认证。
+- 本次复核原 RC3 ZIP CRC 通过；apksigner 在 Android 11（API 30）验证 APK Signature Scheme v2 通过，RC2 与 RC3 证书一致。不把 API 30 下未采用的 v1 记作验证通过。自签证书不代表官方认证。
 - 未执行 RC3 ART 实车验收；不宣称行车可用。
 
 [模拟测试记录](../tests/rc3-recheck.txt) · [安全限制](../SECURITY.md) · [研究文章](https://supermuscleman.github.io/#/note/geely-l6-wechat)

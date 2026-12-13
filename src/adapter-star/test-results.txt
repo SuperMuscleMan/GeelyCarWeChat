@@ -1,0 +1,34 @@
+PASS 1 default disabled
+PASS 2 unknown route blocks
+PASS 3 unknown park blocks
+PASS 4 logged out blocks
+PASS 5 OEM busy blocks
+PASS 6 stale snapshot blocks
+PASS 7 verified opt-in
+PASS 8 other key ignored
+PASS 9 orphan up ignored
+PASS 10 short press ignored
+PASS 11 cancel clears press
+PASS 12 one dispatch despite repeated down
+PASS 13 session busy blocks repeats
+PASS 14 stale session callback ignored
+PASS 15 no release evidence blocks rearm
+PASS 16 native end plus idle evidence rearm
+PASS 17 second session dispatches
+PASS 18 disconnect cannot clear pending audio
+PASS 19 explicit re-enable after release
+PASS 20 route loss between down/up blocks
+PASS 21 dispatch failure latched
+PASS 22 fault prevents auto retry
+PASS 23 star opt-in
+PASS 24 below minimum ignored
+PASS 25 over maximum ignored
+PASS 26 OEM voice key untouched
+PASS 27 minimum inclusive
+PASS 28 release before next gesture
+PASS 29 maximum inclusive
+PASS 30 missing UP on disconnect never triggers
+PASS 31 OEM busy at release blocks
+PASS 32 no listeners: no dispatch
+PASS 33 native bridge exact event pair
+PASS 34 native bridge repeat without aAP

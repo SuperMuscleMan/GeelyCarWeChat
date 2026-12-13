@@ -10,9 +10,9 @@
 
 ## 最新版本
 
-[V3 RC3 发布说明、指纹与构建方法](releases/v3-rc3.md) · [RC2 → RC3 精确补丁](src/rc3/patch_rc2_to_rc3.py)
+[V3 RC3 GitHub 预发布与附件](https://github.com/SuperMuscleMan/GeelyCarWeChat/releases/tag/v3.0.0-rc3) · [版本说明与指纹](releases/v3-rc3.md) · [完整历史构建器](src/rc3/README.md)
 
-GitHub 暂无 APK 下载附件；原签名安装包留存在个人归档。
+Release 提供自研源码、校验清单和 Review；不提供未确认分发授权的 APK。原签名安装包留存在个人归档。
 
 ## 文档与源码
 
@@ -23,4 +23,4 @@ GitHub 暂无 APK 下载附件；原签名安装包留存在个人归档。
 - [安全限制](SECURITY.md)
 - [Java 双键预研核心](src/adapter-dual-calibrated/README.md)
 
-Java 预研核心不是实际 APK 内的新增 DEX。完整历史归档及输入 APK 在个人离线档案中；本仓库以实际上传的文件为准，不代表全部历史材料已经公开。未核实第三方 APK 分发授权，不分发厂商二进制、私钥或未脱敏原始日志。自研代码尚未选定许可证。
+Java 预研核心不是实际 APK 内的新增 DEX。已补入原始 DIAG、RC1、RC2、RC3 构建器及回归脚本。使用合法、指纹完全一致的输入 APK；本仓库不含输入 APK、完整私有归档或旧证书的私钥。未核实第三方 APK 分发授权，不分发厂商二进制、私钥或未脱敏原始日志。自研代码尚未选定许可证。

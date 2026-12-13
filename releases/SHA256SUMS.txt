@@ -1,0 +1,4 @@
+# APK fingerprint for reference only; not a public release asset:
+# 49b1e5c840653c99edc272e8c3e7e1b7c9ab7202699b7868090f11a42511c8da  wechat_car_L6_V3_RC3.apk
+3528f3364ef0590a52ad8074b1193bdddea135778d3482e1e0bc736f8ae1749b  GeelyCarWeChat-v3.0.0-rc3-build-source.zip
+5c45ce082eed5c63f45be96b3735155a8cbb998549c5ded51f721c4b1e85c97b  RC3-Review.txt

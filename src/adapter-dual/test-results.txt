@@ -1,0 +1,38 @@
+PASS 1 disabled
+PASS 2 unverified mapping
+PASS 3 unknown park
+PASS 4 logged out
+PASS 5 stale state
+PASS 6 explicit enable
+PASS 7 star short preserved
+PASS 8 menu short idle no action
+PASS 9 OEM voice unchanged
+PASS 10 cancel idle blocked
+PASS 11 star long confirm
+PASS 12 pending blocks duplicates
+PASS 13 stale token
+PASS 14 native active transition
+PASS 15 confirm active native state
+PASS 16 settle confirm
+PASS 17 menu long cancel while own audio active
+PASS 18 cancel not released
+PASS 19 idle UI not audio release
+PASS 20 release verified
+PASS 21 repeat wake
+PASS 22 disconnect pending
+PASS 23 explicit re-enable after settle
+PASS 24 cancelled gesture
+PASS 25 session changed during press
+PASS 26 unknown audio ownership
+PASS 27 OEM busy
+PASS 28 native state denies confirm
+PASS 29 native state denies cancel
+PASS 30 too long
+PASS 31 too short
+PASS 32 overlap suppressed
+PASS 33 dispatch failure latched
+PASS 34 no retry
+PASS 35 no native listeners
+PASS 36 native confirm pair
+PASS 37 native cancel pair
+PASS 38 repeat native dispatch
