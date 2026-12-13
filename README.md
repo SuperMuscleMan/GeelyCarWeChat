@@ -22,5 +22,6 @@ Release 提供自研源码、校验清单和 Review；不提供未确认分发�
 - [版本记录](CHANGELOG.md)
 - [安全限制](SECURITY.md)
 - [Java 双键预研核心](src/adapter-dual-calibrated/README.md)
+- [L6KeyProbe v0.1 原始源码](src/l6keyprobe/README.md)（历史停车诊断原型，不是 RC3 构建依赖）
 
 Java 预研核心不是实际 APK 内的新增 DEX。已补入原始 DIAG、RC1、RC2、RC3 构建器及回归脚本。使用合法、指纹完全一致的输入 APK；本仓库不含输入 APK、完整私有归档或旧证书的私钥。未核实第三方 APK 分发授权，不分发厂商二进制、私钥或未脱敏原始日志。自研代码尚未选定许可证。
